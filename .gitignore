@@ -1,0 +1,34 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+dist/
+.vite/
+
+# Playwright
+test-results/
+playwright-report/
+blob-report/
+/tests-csharp/RetailTests/bin/
+/tests-csharp/RetailTests/obj/
+
+# dotnet
+*.user
+*.suo
+.vs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Env
+.env
+.env.local

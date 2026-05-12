@@ -1,0 +1,16 @@
+{
+  "name": "retail-interview",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && python3 -m uvicorn main:app --port 3001 --reload",
+    "dev:frontend": "cd frontend && npm run dev",
+    "test": "playwright test",
+    "install:all": "npm install && cd frontend && npm install"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.40.0",
+    "concurrently": "^8.2.0",
+    "typescript": "^5.0.0"
+  }
+}
